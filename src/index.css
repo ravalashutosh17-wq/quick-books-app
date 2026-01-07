@@ -1,0 +1,152 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #111827;
+  background-color: #f8fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.qb-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.qb-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+.qb-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.qb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.qb-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.qb-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 900px) {
+  .qb-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.qb-btn {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+}
+
+.qb-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.qb-btn--primary {
+  background: #2563eb;
+  color: #ffffff;
+}
+.qb-btn--primary:hover {
+  background: #1d4ed8;
+}
+
+.qb-btn--secondary {
+  background: #ffffff;
+  color: #111827;
+  border-color: #e5e7eb;
+}
+.qb-btn--secondary:hover {
+  background: #f3f4f6;
+}
+
+.qb-error {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #7f1d1d;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.qb-muted {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.qb-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.qb-table th,
+.qb-table td {
+  padding: 10px 10px;
+  border-top: 1px solid #e5e7eb;
+  text-align: left;
+  vertical-align: top;
+}
+
+.qb-table thead th {
+  border-top: 0;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.qb-table-wrap {
+  width: 100%;
+  overflow: auto;
+}
